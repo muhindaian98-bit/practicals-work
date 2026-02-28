@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhinda Ian · Web Developer</title>
+    <meta name="description" content="Muhinda Ian - Professional Web Developer from Rwanda. Specializing in modern web applications.">
+    
+    <!-- Spotify-inspired fonts and icons -->
+    <link rel="stylesheet" href="https://use.typekit.net/xyz1abc.css"> <!-- Circular font alternative -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Spotify-style Sidebar Navigation -->
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-nav">
+                <div class="logo-container">
+                    <i class="fas fa-code logo-icon"></i>
+                    <span class="logo-text">Muhinda<span>Ian</span></span>
+                </div>
+                
+                <ul class="nav-links">
+                    <li class="nav-item active">
+                        <a href="index.html">
+                            <i class="fas fa-home"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about">
+                            <i class="fas fa-user"></i>
+                            <span>About</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills">
+                            <i class="fas fa-code"></i>
+                            <span>Skills</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>Projects</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="story.html">
+                            <i class="fas fa-scroll"></i>
+                            <span>Story</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html">
+                            <i class="fas fa-envelope"></i>
+                            <span>Contact</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="playlists-section">
+                    <h4>CODING PLAYLISTS</h4>
+                    <ul class="playlist-links">
+                        <li><a href="#"><i class="fas fa-music"></i> Lo-fi Coding Beats</a></li>
+                        <li><a href="#"><i class="fas fa-headphones"></i> Deep Focus Mix</a></li>
+                        <li><a href="#"><i class="fas fa-microchip"></i> Tech Podcasts</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="user-profile" onclick="toggleUserMenu()">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=150" alt="Muhinda Ian">
+                    <div class="user-info">
+                        <span class="user-name">Muhinda Ian</span>
+                        <span class="user-role">Developer</span>
+                    </div>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area (Spotify-style) -->
+        <main class="main-content">
+            <!-- Top Bar (Spotify-inspired) -->
+            <div class="top-bar">
+                <div class="nav-buttons">
+                    <button class="nav-btn" onclick="history.back()"><i class="fas fa-chevron-left"></i></button>
+                    <button class="nav-btn" onclick="history.forward()"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <div class="top-bar-right">
+                    <button class="upgrade-btn" onclick="showNotification('Premium features coming soon!', 'info')">
+                        <i class="fas fa-crown"></i> Upgrade
+                    </button>
+                    <button class="icon-btn" onclick="toggleDarkMode()">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="icon-btn" onclick="showSearch()">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <div class="user-menu">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=150" alt="User" onclick="toggleUserDropdown()">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Section (Spotify-style Featured) -->
+            <section class="featured-section">
+                <div class="featured-card" id="mainTitle">
+                    <div class="featured-content">
+                        <span class="featured-label">DEVELOPER SPOTLIGHT</span>
+                        <h1 class="featured-title">Muhinda Ian</h1>
+                        <p class="featured-subtitle">Full-Stack Developer crafting digital experiences with precision and creativity.</p>
+                        <div class="featured-buttons">
+                            <button class="btn-primary" onclick="playPortfolio()">
+                                <i class="fas fa-play"></i> View Portfolio
+                            </button>
+                            <button class="btn-secondary" onclick="followDeveloper()">
+                                <i class="far fa-heart"></i> Follow
+                            </button>
+                            <button class="btn-more" onclick="showMoreOptions()">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="featured-image">
+                        <div class="image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400" alt="Muhinda Ian">
+                            <div class="playing-animation">
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section (Spotify-style Card Grid) -->
+            <section id="about" class="content-section">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <a href="story.html" class="show-all">SEE ALL <i class="fas fa-chevron-right"></i></a>
+                </div>
+                
+                <div class="card-grid">
+                    <div class="spotify-card" onclick="openStory('journey')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=300" alt="Coding Journey">
+                            <button class="play-btn"><i class="fas fa-play"></i></button>
+                        </div>
+                        <div class="card-content">
+                            <h3>My Journey</h3>
+                            <p>From Kigali to global tech</p>
+                            <span class="card-subtitle">2018 - Present</span>
+                        </div>
+                    </div>
+
+                    <div class="spotify-card" onclick="openStory('philosophy')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=300" alt="Coding Philosophy">
+                            <button class="play-btn"><i class="fas fa-play"></i></button>
+                        </div>
+                        <div class="card-content">
+                            <h3>Coding Philosophy</h3>
+                            <p>Clean code, creative solutions</p>
+                            <span class="card-subtitle">Developer since 2018</span>
+                        </div>
+                    </div>
+
+                    <div class="spotify-card" onclick="openStory('achievements')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=300" alt="Achievements">
+                            <button class="play-btn"><i class="fas fa-play"></i></button>
+                        </div>
+                        <div class="card-content">
+                            <h3>Achievements</h3>
+                            <p>45+ projects delivered</p>
+                            <span class="card-subtitle">25+ happy clients</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section (Spotify-style Playlist) -->
+            <section id="skills" class="content-section">
+                <div class="section-header">
+                    <h2>Technical Skills</h2>
+                    <a href="#" class="show-all" onclick="showAllSkills()">SEE ALL <i class="fas fa-chevron-right"></i></a>
+                </div>
+                
+                <div class="skills-playlist">
+                    <div class="playlist-header">
+                        <div class="playlist-info">
+                            <h3>Top Technologies</h3>
+                            <p>Most used in 2024</p>
+                        </div>
+                        <button class="playlist-play" onclick="playSkills()">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+
+                    <div class="playlist-items">
+                        <div class="playlist-item" onclick="showSkillDetail('HTML5')">
+                            <div class="item-index">01</div>
+                            <div class="item-icon"><i class="fab fa-html5"></i></div>
+                            <div class="item-info">
+                                <h4>HTML5</h4>
+                                <p>Advanced • 95%</p>
+                            </div>
+                            <div class="item-duration">
+                                <div class="progress-ring" data-progress="95"></div>
+                            </div>
+                            <button class="item-play" onclick="event.stopPropagation(); playSkill('html')">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+
+                        <div class="playlist-item" onclick="showSkillDetail('CSS3')">
+                            <div class="item-index">02</div>
+                            <div class="item-icon"><i class="fab fa-css3-alt"></i></div>
+                            <div class="item-info">
+                                <h4>CSS3</h4>
+                                <p>Advanced • 92%</p>
+                            </div>
+                            <div class="item-duration">
+                                <div class="progress-ring" data-progress="92"></div>
+                            </div>
+                            <button class="item-play" onclick="event.stopPropagation(); playSkill('css')">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+
+                        <div class="playlist-item" onclick="showSkillDetail('JavaScript')">
+                            <div class="item-index">03</div>
+                            <div class="item-icon"><i class="fab fa-js"></i></div>
+                            <div class="item-info">
+                                <h4>JavaScript</h4>
+                                <p>Advanced • 88%</p>
+                            </div>
+                            <div class="item-duration">
+                                <div class="progress-ring" data-progress="88"></div>
+                            </div>
+                            <button class="item-play" onclick="event.stopPropagation(); playSkill('js')">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+
+                        <div class="playlist-item" onclick="showSkillDetail('React')">
+                            <div class="item-index">04</div>
+                            <div class="item-icon"><i class="fab fa-react"></i></div>
+                            <div class="item-info">
+                                <h4>React</h4>
+                                <p>Intermediate • 78%</p>
+                            </div>
+                            <div class="item-duration">
+                                <div class="progress-ring" data-progress="78"></div>
+                            </div>
+                            <button class="item-play" onclick="event.stopPropagation(); playSkill('react')">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+
+                        <div class="playlist-item" onclick="showSkillDetail('Python')">
+                            <div class="item-index">05</div>
+                            <div class="item-icon"><i class="fab fa-python"></i></div>
+                            <div class="item-info">
+                                <h4>Python</h4>
+                                <p>Intermediate • 82%</p>
+                            </div>
+                            <div class="item-duration">
+                                <div class="progress-ring" data-progress="82"></div>
+                            </div>
+                            <button class="item-play" onclick="event.stopPropagation(); playSkill('python')">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section (Spotify-style Albums) -->
+            <section id="projects" class="content-section">
+                <div class="section-header">
+                    <h2>Featured Projects</h2>
+                    <a href="#" class="show-all" onclick="showAllProjects()">SEE ALL <i class="fas fa-chevron-right"></i></a>
+                </div>
+                
+                <div class="album-grid">
+                    <div class="album-card" onclick="openProject('ecommerce')">
+                        <div class="album-image">
+                            <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=300" alt="E-commerce Platform">
+                            <div class="album-overlay">
+                                <button class="album-play"><i class="fas fa-play"></i></button>
+                                <button class="album-like"><i class="far fa-heart"></i></button>
+                                <button class="album-more"><i class="fas fa-ellipsis-h"></i></button>
+                            </div>
+                        </div>
+                        <div class="album-info">
+                            <h4>E-Commerce Platform</h4>
+                            <p>Full-stack • React, Node.js</p>
+                        </div>
+                    </div>
+
+                    <div class="album-card" onclick="openProject('dashboard')">
+                        <div class="album-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300" alt="Analytics Dashboard">
+                            <div class="album-overlay">
+                                <button class="album-play"><i class="fas fa-play"></i></button>
+                                <button class="album-like"><i class="far fa-heart"></i></button>
+                                <button class="album-more"><i class="fas fa-ellipsis-h"></i></button>
+                            </div>
+                        </div>
+                        <div class="album-info">
+                            <h4>Analytics Dashboard</h4>
+                            <p>Vue.js • D3.js • Firebase</p>
+                        </div>
+                    </div>
+
+                    <div class="album-card" onclick="openProject('mobile')">
+                        <div class="album-image">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=300" alt="Mobile App">
+                            <div class="album-overlay">
+                                <button class="album-play"><i class="fas fa-play"></i></button>
+                                <button class="album-like"><i class="far fa-heart"></i></button>
+                                <button class="album-more"><i class="fas fa-ellipsis-h"></i></button>
+                            </div>
+                        </div>
+                        <div class="album-info">
+                            <h4>Fitness Tracker App</h4>
+                            <p>React Native • MongoDB</p>
+                        </div>
+                    </div>
+
+                    <div class="album-card" onclick="openProject('portfolio')">
+                        <div class="album-image">
+                            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=300" alt="Portfolio">
+                            <div class="album-overlay">
+                                <button class="album-play"><i class="fas fa-play"></i></button>
+                                <button class="album-like"><i class="far fa-heart"></i></button>
+                                <button class="album-more"><i class="fas fa-ellipsis-h"></i></button>
+                            </div>
+                        </div>
+                        <div class="album-info">
+                            <h4>Creative Portfolio</h4>
+                            <p>GSAP • Three.js • Custom</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recently Added (Spotify-style) -->
+            <section class="content-section">
+                <div class="section-header">
+                    <h2>Recently Added</h2>
+                    <a href="#" class="show-all">SEE ALL <i class="fas fa-chevron-right"></i></a>
+                </div>
+                
+                <div class="recent-grid">
+                    <div class="recent-item" onclick="showRecent('blog')">
+                        <i class="fas fa-blog"></i>
+                        <div class="recent-info">
+                            <h4>Tech Blog Post</h4>
+                            <p>Modern CSS Techniques</p>
+                        </div>
+                        <span class="recent-time">2 days ago</span>
+                    </div>
+                    
+                    <div class="recent-item" onclick="showRecent('tutorial')">
+                        <i class="fas fa-video"></i>
+                        <div class="recent-info">
+                            <h4>React Tutorial</h4>
+                            <p>Hooks Deep Dive</p>
+                        </div>
+                        <span class="recent-time">5 days ago</span>
+                    </div>
+                    
+                    <div class="recent-item" onclick="showRecent('podcast')">
+                        <i class="fas fa-podcast"></i>
+                        <div class="recent-info">
+                            <h4>Dev Podcast</h4>
+                            <p>Interview with Senior Dev</p>
+                        </div>
+                        <span class="recent-time">1 week ago</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Now Playing Bar (Spotify-style) -->
+        <div class="now-playing-bar">
+            <div class="now-playing-left">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=50" alt="Current" class="now-playing-img">
+                <div class="now-playing-info">
+                    <div class="now-playing-title">Muhinda Ian</div>
+                    <div class="now-playing-artist">Full-Stack Developer</div>
+                </div>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+            
+            <div class="now-playing-center">
+                <div class="player-controls">
+                    <button class="control-btn"><i class="fas fa-random"></i></button>
+                    <button class="control-btn"><i class="fas fa-step-backward"></i></button>
+                    <button class="control-btn play-pause" onclick="togglePlayback()">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <button class="control-btn"><i class="fas fa-step-forward"></i></button>
+                    <button class="control-btn"><i class="fas fa-redo-alt"></i></button>
+                </div>
+                <div class="progress-container">
+                    <span class="time current">1:23</span>
+                    <div class="progress-bar" onclick="seekProgress(event)">
+                        <div class="progress-filled" style="width: 45%"></div>
+                    </div>
+                    <span class="time total">3:45</span>
+                </div>
+            </div>
+            
+            <div class="now-playing-right">
+                <button class="control-btn"><i class="fas fa-list-ul"></i></button>
+                <button class="control-btn"><i class="fas fa-desktop"></i></button>
+                <button class="control-btn"><i class="fas fa-volume-up"></i></button>
+                <div class="volume-bar">
+                    <div class="volume-progress" style="width: 70%"></div>
+                </div>
+                <button class="control-btn" onclick="toggleFullscreen()"><i class="fas fa-expand"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Context Menu (Right-click) -->
+    <div class="context-menu" id="contextMenu">
+        <ul>
+            <li onclick="addToPlaylist()"><i class="fas fa-plus"></i> Add to playlist</li>
+            <li onclick="shareProject()"><i class="fas fa-share"></i> Share</li>
+            <li onclick="copyLink()"><i class="fas fa-link"></i> Copy link</li>
+            <li onclick="openInNewTab()"><i class="fas fa-external-link-alt"></i> Open in new tab</li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
